@@ -1,1 +1,4 @@
+# app-ads.txt — ttc-studio 전체 앱 공통
+# AdMob 게시자 ID(pub-...)는 계정 단위이므로 앱이 늘어나도 아래 한 줄로 충분함.
+# 새 앱 추가 시: Play Console 웹사이트 필드만 https://ttc-studio.github.io 로 설정하면 됨.
 google.com, pub-4710152968528474, DIRECT, f08c47fec0942fa0
