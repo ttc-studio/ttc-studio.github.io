@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ttc-studio.github.io/gongsitrack-packs/sitemap.xml
